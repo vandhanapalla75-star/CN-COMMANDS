@@ -1,0 +1,184 @@
+Microsoft Windows [Version 10.0.26300.10253]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\vandh>ipconfig
+
+Windows IP Configuration
+
+
+Wireless LAN adapter Local Area Connection* 1:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Local Area Connection* 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . :
+   Link-local IPv6 Address . . . . . : fe80::a1e:7652:1863:fce3%10
+   IPv4 Address. . . . . . . . . . . : 10.10.7.10
+   Subnet Mask . . . . . . . . . . . : 255.255.240.0
+   Default Gateway . . . . . . . . . : 10.10.0.1
+
+C:\Users\vandh>ipconfig /all
+
+Windows IP Configuration
+
+   Host Name . . . . . . . . . . . . : VANDHANA
+   Primary Dns Suffix  . . . . . . . :
+   Node Type . . . . . . . . . . . . : Mixed
+   IP Routing Enabled. . . . . . . . : No
+   WINS Proxy Enabled. . . . . . . . : No
+
+Wireless LAN adapter Local Area Connection* 1:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter
+   Physical Address. . . . . . . . . : 04-F0-EE-63-B6-A0
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Local Area Connection* 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter #2
+   Physical Address. . . . . . . . . : 06-F0-EE-63-B6-9F
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Intel(R) Wi-Fi 6E AX211 160MHz
+   Physical Address. . . . . . . . . : 04-F0-EE-63-B6-9F
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::a1e:7652:1863:fce3%10(Preferred)
+   IPv4 Address. . . . . . . . . . . : 10.10.7.10(Preferred)
+   Subnet Mask . . . . . . . . . . . : 255.255.240.0
+   Lease Obtained. . . . . . . . . . : 19 December 2026 21:54:04
+   Lease Expires . . . . . . . . . . : 20 December 2026 04:04:40
+   Default Gateway . . . . . . . . . : 10.10.0.1
+   DHCP Server . . . . . . . . . . . : 10.10.0.1
+   DHCPv6 IAID . . . . . . . . . . . : 100987118
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-30-2E-65-15-00-03-64-44-E0-D4
+   DNS Servers . . . . . . . . . . . : 119.235.48.3
+                                       119.235.48.2
+                                       8.8.8.8
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+C:\Users\vandh>ping 127.0.0.1
+
+Pinging 127.0.0.1 with 32 bytes of data:
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+
+Ping statistics for 127.0.0.1:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+
+C:\Users\vandh>ping 192.168.1.1
+
+Pinging 192.168.1.1 with 32 bytes of data:
+Request timed out.
+Request timed out.
+Request timed out.
+Request timed out.
+
+Ping statistics for 192.168.1.1:
+    Packets: Sent = 4, Received = 0, Lost = 4 (100% loss),
+
+C:\Users\vandh>ping 8.8.8.8
+
+Pinging 8.8.8.8 with 32 bytes of data:
+Reply from 8.8.8.8: bytes=32 time=24ms TTL=116
+Reply from 8.8.8.8: bytes=32 time=27ms TTL=116
+Reply from 8.8.8.8: bytes=32 time=30ms TTL=116
+Reply from 8.8.8.8: bytes=32 time=23ms TTL=116
+
+Ping statistics for 8.8.8.8:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 23ms, Maximum = 30ms, Average = 26ms
+
+C:\Users\vandh>nslookup google.com
+Server:  ns2.dvpl.in
+Address:  119.235.48.3
+
+Non-authoritative answer:
+Name:    google.com
+Addresses:  2404:6800:4000:1015::64
+          2404:6800:4000:1015::8a
+          2404:6800:4000:1015::65
+          2404:6800:4000:1015::66
+          142.251.126.113
+          142.251.126.139
+          142.251.126.101
+          142.251.126.100
+          142.251.126.138
+          142.251.126.102
+
+
+C:\Users\vandh>tracert google.com
+
+Tracing route to google.com [142.251.126.139]
+over a maximum of 30 hops:
+
+  1     9 ms     2 ms     2 ms  10.10.0.1
+  2     9 ms     3 ms     3 ms  53.235.119.static-hyd.dvpl [119.235.53.129]
+  3     *        9 ms     6 ms  static-1.151.194.14-tataidc.co.in [14.194.151.1]
+  4     *        8 ms     6 ms  10.129.33.70
+  5    23 ms    16 ms    18 ms  10.129.226.222
+  6     *        *        *     Request timed out.
+  7    33 ms    18 ms   474 ms  72.14.210.20
+  8    42 ms    33 ms   110 ms  cn-in-f139.1e100.net [142.251.126.139]
+
+Trace complete.
+
+C:\Users\vandh>tracert google.com
+
+Tracing route to google.com [142.251.126.139]
+over a maximum of 30 hops:
+
+  1     4 ms    10 ms     5 ms  10.10.0.1
+  2    13 ms   346 ms   106 ms  53.235.119.static-hyd.dvpl [119.235.53.129]
+  3    52 ms     4 ms    12 ms  static-1.151.194.14-tataidc.co.in [14.194.151.1]
+  4     *       82 ms     6 ms  10.129.33.70
+  5    83 ms   179 ms    32 ms  10.129.226.222
+  6     *        *        *     Request timed out.
+  7   102 ms    51 ms    20 ms  72.14.210.20
+  8    31 ms    51 ms     *     cn-in-f139.1e100.net [142.251.126.139]
+  9    52 ms   157 ms   141 ms  cn-in-f139.1e100.net [142.251.126.139]
+
+Trace complete.
+
+C:\Users\vandh>getmac
+
+Physical Address    Transport Name
+=================== ==========================================================
+04-F0-EE-63-B6-9F   \Device\Tcpip_{AA9E6C0B-DD3C-4027-9162-1E8E57B7CC8C}
+               getmac^A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
